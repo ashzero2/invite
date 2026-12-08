@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#302219">
+  <meta name="description" content="A thanksgiving and baby shower for Jeni, Saturday 19 December 2026 at 11 a.m. in KTC Nagar, Tirunelveli.">
+  <title>Jeni · Thanksgiving &amp; Baby Shower</title>
+  <link rel="stylesheet" href="invitation.css">
+</head>
+<body>
+  <main>
+    <article class="invitation">
+      <button id="language" type="button" hidden lang="ta">தமிழ்</button>
+      <div class="inscription">
+        <figure>
+          <blockquote>
+            <p class="en">“Behold, children are a heritage from the LORD, the fruit of the womb a reward.”</p>
+            <p class="ta" lang="ta">“இதோ, பிள்ளைகள் கர்த்தரால் வரும் சுதந்தரம்; கர்ப்பத்தின் கனி அவரால் கிடைக்கும் பலன்.”</p>
+          </blockquote>
+          <figcaption><span class="en">Psalm 127:3</span><span class="ta" lang="ta">சங்கீதம் 127:3</span></figcaption>
+        </figure>
+        <h1><span class="en">Jeni</span><span class="ta" lang="ta">ஜெனி</span></h1>
+        <p class="occasion"><span class="en">Please join us for her thanksgiving and baby shower.</span><span class="ta" lang="ta">நன்றி ஆராதனை மற்றும் வளைகாப்பு விழாவிற்கு உங்களை அன்புடன் அழைக்கிறோம்.</span></p>
+      </div>
+    </article>
+    <section class="gathering" aria-label="When and where">
+      <div>
+        <time datetime="2026-12-19T11:00:00+05:30"><span class="en">Saturday, 19 December 2026</span><span class="ta" lang="ta">சனிக்கிழமை, 19 டிசம்பர் 2026</span></time>
+        <p><span class="en">Prayer at 11 a.m., followed by lunch.</span><span class="ta" lang="ta">காலை 11 மணிக்கு ஜெபம். பின்னர் மதிய விருந்து.</span></p>
+      </div>
+      <div>
+        <span class="en">KTC Nagar, Tirunelveli</span><span class="ta" lang="ta">கே.டி.சி. நகர், திருநெல்வேலி</span>
+        <p><a href="https://www.google.com/maps/search/?api=1&amp;query=KTC%20Nagar%2C%20Tirunelveli"><span class="en">View map</span><span class="ta" lang="ta">வரைபடத்தில் பார்க்க</span></a></p>
+      </div>
+    </section>
+  </main>
+  <script>
+    const language = document.getElementById('language');
+    language.hidden = false;
+    language.addEventListener('click', () => {
+      const showTamil = document.documentElement.lang === 'en';
+      document.documentElement.lang = showTamil ? 'ta' : 'en';
+      language.lang = showTamil ? 'en' : 'ta';
+      language.textContent = showTamil ? 'English' : 'தமிழ்';
+    });
+  </script>
+</body>
+</html>
